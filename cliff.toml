@@ -42,5 +42,5 @@ commit_parsers = [
 ]
 
 [remote.github]
-owner = "somaz94"
-repo = "template-python-action"
+owner = "YOUR_USERNAME"
+repo = "YOUR_ACTION"
